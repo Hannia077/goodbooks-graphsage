@@ -1,9 +1,7 @@
-
-
 # Model & tensor
 models/*
 !models/.gitkeep
-*.pt
+!models/*.pt
 *.pth
 
 # Jupyter & Python
@@ -15,4 +13,3 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .vscode/
-.idea/
