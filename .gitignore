@@ -1,7 +1,4 @@
-# Data (besar, unduh dari Kaggle)
-data/raw/
-data/clean/
-*.zip
+
 
 # Model & tensor
 models/*
