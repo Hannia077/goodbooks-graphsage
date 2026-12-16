@@ -1,0 +1,5 @@
+ukuran,nilai
+rata2_buku_relevan_per_pembaca,6.518526405451448
+precision@10_acak,0.0006518526405451448
+precision@10_B0,0.0006388415672913117
+spearman_frekuensi_target_vs_ratings_count,0.09359690315300788
