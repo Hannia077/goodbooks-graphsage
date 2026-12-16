@@ -29,6 +29,36 @@ user_id,model,peringkat,book_id,judul,benar_diminati
 34803,B2 MLP fitur lengkap,8,5447,The Rent Collector,False
 34803,B2 MLP fitur lengkap,9,6228,"Fool's Quest  (The Fitz and The Fool, #2)",False
 34803,B2 MLP fitur lengkap,10,8362,Evicted: Poverty and Profit in the American City,False
+34803,G1 GraphSAGE fitur dasar,1,4483,It's a Magical World: A Calvin and Hobbes Collection,False
+34803,G1 GraphSAGE fitur dasar,2,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,False
+34803,G1 GraphSAGE fitur dasar,3,5376,The Constitution of the United States of America,False
+34803,G1 GraphSAGE fitur dasar,4,4653,The Complete Novels,False
+34803,G1 GraphSAGE fitur dasar,5,5991,Miss Rumphius,False
+34803,G1 GraphSAGE fitur dasar,6,4154,"Book of Mormon, Doctrine and Covenants, Pearl of Great Price",False
+34803,G1 GraphSAGE fitur dasar,7,6361,There's Treasure Everywhere: A Calvin and Hobbes Collection,False
+34803,G1 GraphSAGE fitur dasar,8,2527,"A Song of Ice and Fire (A Song of Ice and Fire, #1-5)",False
+34803,G1 GraphSAGE fitur dasar,9,5207,The Days Are Just Packed: A Calvin and Hobbes Collection,False
+34803,G1 GraphSAGE fitur dasar,10,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,False
+34803,G2 GraphSAGE fitur lengkap,1,1595,Long Walk to Freedom,False
+34803,G2 GraphSAGE fitur lengkap,2,4868,Jesus the Christ,False
+34803,G2 GraphSAGE fitur lengkap,3,2527,"A Song of Ice and Fire (A Song of Ice and Fire, #1-5)",False
+34803,G2 GraphSAGE fitur lengkap,4,2651,Undaunted Courage: The Pioneering First Mission to Explore America's Wild Frontier,False
+34803,G2 GraphSAGE fitur lengkap,5,6425,"Here be Dragons (Welsh Princes, #1)",False
+34803,G2 GraphSAGE fitur lengkap,6,5707,"The System of the World (The Baroque Cycle, #3)",False
+34803,G2 GraphSAGE fitur lengkap,7,3941,"The Winter King (The Warlord Chronicles, #1)",False
+34803,G2 GraphSAGE fitur lengkap,8,4017,"The Pale Horseman (The Saxon Stories, #2)",False
+34803,G2 GraphSAGE fitur lengkap,9,2436,Touching the Void: The True Story of One Man's Miraculous Survival,False
+34803,G2 GraphSAGE fitur lengkap,10,6480,The Sunne in Splendour,False
+34803,G2-P GraphSAGE tanpa stat. Goodreads,1,2651,Undaunted Courage: The Pioneering First Mission to Explore America's Wild Frontier,False
+34803,G2-P GraphSAGE tanpa stat. Goodreads,2,2834,The Guns of August,False
+34803,G2-P GraphSAGE tanpa stat. Goodreads,3,2647,Flags of Our Fathers,False
+34803,G2-P GraphSAGE tanpa stat. Goodreads,4,3071,Founding Brothers: The Revolutionary Generation,False
+34803,G2-P GraphSAGE tanpa stat. Goodreads,5,2703,Hell's Angels: A Strange and Terrible Saga,False
+34803,G2-P GraphSAGE tanpa stat. Goodreads,6,4064,From Hell,False
+34803,G2-P GraphSAGE tanpa stat. Goodreads,7,4906,A Distant Mirror:  The Calamitous 14th Century,False
+34803,G2-P GraphSAGE tanpa stat. Goodreads,8,3543,How the Irish Saved Civilization,False
+34803,G2-P GraphSAGE tanpa stat. Goodreads,9,3049,The Teachings of Don Juan: A Yaqui Way of Knowledge ,False
+34803,G2-P GraphSAGE tanpa stat. Goodreads,10,2958,"Gödel, Escher, Bach: An Eternal Golden Braid",False
 4771,B0 Popularitas,1,3885,Born a Crime: Stories From a South African Childhood,False
 4771,B0 Popularitas,2,5580,The Calvin and Hobbes Lazy Sunday Book,False
 4771,B0 Popularitas,3,3660,The Wake (The Sandman #10),False
@@ -59,6 +89,36 @@ user_id,model,peringkat,book_id,judul,benar_diminati
 4771,B2 MLP fitur lengkap,8,9570,المانيفستو,False
 4771,B2 MLP fitur lengkap,9,8323,Homicide: A Year on the Killing Streets,False
 4771,B2 MLP fitur lengkap,10,7949,Auschwitz: A Doctor's Eyewitness Account,False
+4771,G1 GraphSAGE fitur dasar,1,7403,"A Dog's Journey (A Dog's Purpose, #2)",False
+4771,G1 GraphSAGE fitur dasar,2,9294,The Auschwitz Escape,False
+4771,G1 GraphSAGE fitur dasar,3,8933,"Red Notice: A True Story of High Finance, Murder, and One Man’s Fight for Justice",False
+4771,G1 GraphSAGE fitur dasar,4,7762,Mornings in Jenin,False
+4771,G1 GraphSAGE fitur dasar,5,7131,"Breaking Night: A Memoir of Forgiveness, Survival, and My Journey from Homeless to Harvard",False
+4771,G1 GraphSAGE fitur dasar,6,9967,الحرافيش,False
+4771,G1 GraphSAGE fitur dasar,7,7275,"Far from the Tree: Parents, Children, and the Search for Identity",False
+4771,G1 GraphSAGE fitur dasar,8,6040,"The Screaming Staircase (Lockwood & Co., #1)",False
+4771,G1 GraphSAGE fitur dasar,9,9501,The Last Time We Say Goodbye,False
+4771,G1 GraphSAGE fitur dasar,10,6784,Ina May's Guide to Childbirth,False
+4771,G2 GraphSAGE fitur lengkap,1,6583,Shoe Dog: A Memoir by the Creator of NIKE,False
+4771,G2 GraphSAGE fitur lengkap,2,8362,Evicted: Poverty and Profit in the American City,False
+4771,G2 GraphSAGE fitur lengkap,3,7902,A Higher Call: An Incredible True Story of Combat and Chivalry in the War-Torn Skies of World War II,False
+4771,G2 GraphSAGE fitur lengkap,4,6862,"March: Book One (March, #1)",False
+4771,G2 GraphSAGE fitur lengkap,5,9842,Humans of New York: Stories,False
+4771,G2 GraphSAGE fitur lengkap,6,8926,Humans of New York,False
+4771,G2 GraphSAGE fitur lengkap,7,5990,الطنطورية,False
+4771,G2 GraphSAGE fitur lengkap,8,8182,Fearless: The Heroic Story of One Navy SEAL's Sacrifice in the Hunt for Osama Bin Laden and the Unwavering Devotion of the Woman Who Loved Him,False
+4771,G2 GraphSAGE fitur lengkap,9,7823,عائد إلى حيفا,False
+4771,G2 GraphSAGE fitur lengkap,10,7537,Citizen: An American Lyric,False
+4771,G2-P GraphSAGE tanpa stat. Goodreads,1,6639,The Righteous Mind: Why Good People are Divided by Politics and Religion,False
+4771,G2-P GraphSAGE tanpa stat. Goodreads,2,3251,حوار مع صديقي الملحد,False
+4771,G2-P GraphSAGE tanpa stat. Goodreads,3,7537,Citizen: An American Lyric,False
+4771,G2-P GraphSAGE tanpa stat. Goodreads,4,7902,A Higher Call: An Incredible True Story of Combat and Chivalry in the War-Torn Skies of World War II,False
+4771,G2-P GraphSAGE tanpa stat. Goodreads,5,8748,رأيت رام الله,False
+4771,G2-P GraphSAGE tanpa stat. Goodreads,6,4760,رحلتي من الشك إلى الإيمان,False
+4771,G2-P GraphSAGE tanpa stat. Goodreads,7,6363,"In the Plex: How Google Thinks, Works, and Shapes Our Lives",False
+4771,G2-P GraphSAGE tanpa stat. Goodreads,8,8515,This Time Together: Laughter and Reflection,False
+4771,G2-P GraphSAGE tanpa stat. Goodreads,9,3694,Love Does: Discover a Secretly Incredible Life in an Ordinary World,False
+4771,G2-P GraphSAGE tanpa stat. Goodreads,10,7754,The Road to Character,False
 41296,B0 Popularitas,1,3885,Born a Crime: Stories From a South African Childhood,False
 41296,B0 Popularitas,2,5580,The Calvin and Hobbes Lazy Sunday Book,False
 41296,B0 Popularitas,3,3660,The Wake (The Sandman #10),False
@@ -89,3 +149,33 @@ user_id,model,peringkat,book_id,judul,benar_diminati
 41296,B2 MLP fitur lengkap,8,9912,Henry's Freedom Box: A True Story from the Underground Railroad,False
 41296,B2 MLP fitur lengkap,9,8374,Darth Vader and Son,False
 41296,B2 MLP fitur lengkap,10,7685,The Lions of Little Rock,False
+41296,G1 GraphSAGE fitur dasar,1,7440,100 Love Sonnets,False
+41296,G1 GraphSAGE fitur dasar,2,4441,The Aleph and Other Stories ,False
+41296,G1 GraphSAGE fitur dasar,3,8687,H.M.S. Surprise,False
+41296,G1 GraphSAGE fitur dasar,4,7501,"Post Captain (Aubrey/Maturin, #2)",False
+41296,G1 GraphSAGE fitur dasar,5,4981,Orthodoxy,False
+41296,G1 GraphSAGE fitur dasar,6,8393,"Enemy of God (The Warlord Chronicles, #2)",False
+41296,G1 GraphSAGE fitur dasar,7,8949,"Paradiso (The Divine Comedy, #3)",False
+41296,G1 GraphSAGE fitur dasar,8,7173,Musashi,False
+41296,G1 GraphSAGE fitur dasar,9,8818,"Will You Please Be Quiet, Please?",False
+41296,G1 GraphSAGE fitur dasar,10,5978,Pedagogy of the Oppressed,False
+41296,G2 GraphSAGE fitur lengkap,1,8126,"Point of Impact (Bob Lee Swagger, #1)",False
+41296,G2 GraphSAGE fitur lengkap,2,8861,"Sunset Express (Elvis Cole, #6)",False
+41296,G2 GraphSAGE fitur lengkap,3,8057,Absent In The Spring,False
+41296,G2 GraphSAGE fitur lengkap,4,7376,"Black List (Scot Harvath, #11)",False
+41296,G2 GraphSAGE fitur lengkap,5,8863,The Guns of Navarone,False
+41296,G2 GraphSAGE fitur lengkap,6,8751,"Threat Vector (Jack Ryan Universe, #15)",False
+41296,G2 GraphSAGE fitur lengkap,7,8596,"Chasing Darkness (Elvis Cole, #12)",False
+41296,G2 GraphSAGE fitur lengkap,8,7439,"Revelation (Matthew Shardlake, #4)",False
+41296,G2 GraphSAGE fitur lengkap,9,7380,"Dark Fire (Matthew Shardlake, #2)",False
+41296,G2 GraphSAGE fitur lengkap,10,8407,"The Survivor (Mitch Rapp, #14)",False
+41296,G2-P GraphSAGE tanpa stat. Goodreads,1,6499,"Silver Blaze (The Memoirs of Sherlock Holmes, #1)",False
+41296,G2-P GraphSAGE tanpa stat. Goodreads,2,8963,Ice Station Zebra,False
+41296,G2-P GraphSAGE tanpa stat. Goodreads,3,9197,Trouble Is My Business,False
+41296,G2-P GraphSAGE tanpa stat. Goodreads,4,9134,Streams in the Desert,False
+41296,G2-P GraphSAGE tanpa stat. Goodreads,5,8146,"Eye of the Storm (Sean Dillon, #1)",False
+41296,G2-P GraphSAGE tanpa stat. Goodreads,6,8863,The Guns of Navarone,False
+41296,G2-P GraphSAGE tanpa stat. Goodreads,7,7860,The Way to Cook,False
+41296,G2-P GraphSAGE tanpa stat. Goodreads,8,6978,Foxe's Book of Martyrs,False
+41296,G2-P GraphSAGE tanpa stat. Goodreads,9,3890,The Power of a Praying Woman,False
+41296,G2-P GraphSAGE tanpa stat. Goodreads,10,6524,The Imitation of Christ,False
