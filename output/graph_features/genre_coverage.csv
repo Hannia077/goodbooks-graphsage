@@ -1,0 +1,25 @@
+genre,alias,jumlah_tag_cocok,tag_tercocok,jumlah_buku
+fantasy,fantasy,1,fantasy,4259
+romance,romance,2,"romance, romance-رومانسي",4251
+mystery,"mystery, mystery-thriller",2,"mystery, mystery-thriller",3707
+science_fiction,"science-fiction, sci-fi, scifi",6,"sci-fi, sci_fi, science-fiction, science-fiction-خيالي, science_fiction, scifi",2477
+historical_fiction,historical-fiction,2,"historical-fiction, historical_fiction",2590
+young_adult,"young-adult, ya",3,"ya, young-adult, young_adult",3692
+contemporary,contemporary,1,contemporary,5287
+classics,"classics, classic",2,"classic, classics",2845
+non_fiction,"non-fiction, nonfiction",3,"non-fiction, non_fiction, nonfiction",2153
+paranormal,paranormal,1,paranormal,1941
+horror,horror,1,horror,1372
+thriller,thriller,1,thriller,2522
+crime,crime,2,"crime, crime-جريمة",2083
+adventure,adventure,1,adventure,3661
+children,"children, childrens, childrens-books",5,"children, children-, childrens, childrens-books, childrens_books",1458
+poetry,poetry,5,"_poetry, poetry, poetry-شعر, poetry-诗歌, شعر-poetry",377
+biography,"biography, biographies, autobiography",4,"autobiography, autobiography-, biographies, biography",1123
+history,history,2,"-history, history",2138
+humor,"humor, humour",3,"humor, humour, humour-",2196
+graphic_novels,"graphic-novels, graphic-novel",4,"graphic-novel, graphic-novels, graphic_novel, graphic_novels",506
+manga,manga,2,"manga, manga-_",196
+drama,drama,1,drama,3046
+literature,"literature, literary-fiction",5,"literary-fiction, literature, literature-, literature-ادبیات, ادبیات-literature",3152
+religion,"religion, religious-fiction",4,"religion, religion-, religion-دين, religious-fiction",906

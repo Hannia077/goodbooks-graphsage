@@ -1,0 +1,4 @@
+split,edge_target_rating_asli,positif_rating_ge_4,negatif_eksplisit_rating_le_3,pseudo_negative_tetap,pseudo_negative_train_per_epoch,total_edge_supervisi_saat_ini
+train,236258,157007,79251,0,157007,236258
+validation,48816,32566,16250,32566,0,81382
+test,47470,30611,16859,30611,0,78081

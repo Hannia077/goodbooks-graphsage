@@ -1,0 +1,5 @@
+split,jumlah_user,edge_context,edge_target
+train,42705,545780,236258
+validation,5338,51227,48816
+test,5339,49885,47470
+train_support_singleton,42,42,0

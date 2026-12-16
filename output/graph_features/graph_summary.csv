@@ -1,0 +1,16 @@
+komponen,jumlah
+Node User,53424
+Node Book,10000
+Total node,63424
+Edge train graph,545822
+Edge validation graph,597049
+Edge test graph,595707
+Edge singleton support,42
+Target train rating asli,236258
+Target validation rating asli,48816
+Target test rating asli,47470
+Fitur User dasar,8
+Fitur User penuh,9
+Fitur Book G1,6
+Fitur Book G2,30
+Fitur Book G2-P,27

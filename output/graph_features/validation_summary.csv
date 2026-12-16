@@ -1,0 +1,14 @@
+pemeriksaan,status
+User train/validation/test saling eksklusif,LULUS
+Node mempertahankan seluruh User dari ratings,LULUS
+"Dimensi fitur G1 = User 8, Book 6",LULUS
+"Dimensi fitur G2 = User 9, Book 30",LULUS
+"Dimensi fitur G2-P = User 9, Book 27",LULUS
+Fitur User dimask sesuai fase graf,LULUS
+Train graph tidak memuat target train,LULUS
+Validation graph tidak memuat target/test context,LULUS
+Test graph tidak memuat target/validation context,LULUS
+Edge reverse konsisten untuk semua fase/varian,LULUS
+Pseudo-negative validation/test tidak ada di ratings/to_read,LULUS
+Pseudo-negative validation/test dilarang untuk train sampler,LULUS
+Training pseudo-negative disiapkan untuk resampling tiap epoch,LULUS
