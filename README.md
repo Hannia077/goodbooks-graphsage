@@ -41,7 +41,8 @@ Diuji pada **5.339 pembaca baru** yang tidak pernah dilihat model saat pelatihan
 ![Arsitektur](notebooks/output/models/gnn_architecture.png)
 
 - Proyeksi linear per tipe simpul → **2 lapis HeteroSAGEConv** (mean aggregation, residual + LayerNorm) → decoder MLP pada `[h_u ‖ h_b ‖ h_u ⊙ h_b]`
-- `LinkNeighborLoader` dengan fan-out **[20, 10]**, Adam (lr 0,001), `BCEWithLogitsLoss`, 15 epoch
+- Mini-batch sampling tetangga dengan `SubgraphFallbackLoader` (sampler k-hop berbasis CSR, fan-out **[20, 10]**, batch 16.384), dipakai karena backend `LinkNeighborLoader` (pyg-lib/torch-sparse) tidak tersedia; validasi dan uji memakai graf penuh
+- Adam (lr 0,001), gradient clipping 1,0, `BCEWithLogitsLoss`, 15 epoch
 - Konfigurasi terbaik: **G2, hidden 128, dropout 0,2, decoder MLP** (ROC-AUC validasi 0,848)
 
 | Varian | Fitur User | Fitur Book |
