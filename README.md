@@ -64,11 +64,11 @@ Baseline: **B0** rekomendasi buku terpopuler, **B1/B2** MLP tanpa graf dengan fi
 │   ├── 02_graph_features.ipynb      # fitur simpul, konstruksi graf, split, negative sampling
 │   ├── 03_model_training.ipynb      # arsitektur & pelatihan GraphSAGE, tuning hyperparameter
 │   ├── 04_evaluation.ipynb          # baseline B0–B2, evaluasi seluruh model, analisis cold-start
+│   ├── 05_exploratory_network_analysis.ipynb  # ENA: derajat, sentralitas/PageRank, heterophily, genre, subgraf
 │   └── output/
 │       ├── graph_features/          # fitur simpul, busur per split, ringkasan graf
 │       ├── models/                  # checkpoint .pt, embedding, kurva latihan, hasil tuning
 │       └── evaluation/              # metrik, cold-start, contoh Top-10, grafik
-├── Exploratory Network Analysis     # notebook ENA (derajat, PageRank, genre, subgraf)
 ├── requirements.txt
 └── README.md
 ```
@@ -86,6 +86,7 @@ Baseline: **B0** rekomendasi buku terpopuler, **B1/B2** MLP tanpa graf dengan fi
    - Notebook 02 membuat file graf `graph_features_*.pt` (tidak diunggah karena besar) yang dibutuhkan Notebook 03 dan 04.
    - Pelatihan GraphSAGE (Notebook 03) disarankan memakai GPU, misalnya Google Colab.
    - Notebook 04 dapat langsung memakai checkpoint di `notebooks/output/models/` tanpa melatih ulang.
+4. Notebook `05_exploratory_network_analysis.ipynb` (ENA) berdiri sendiri dan dapat dijalankan kapan saja. Notebook ini membaca file Kaggle `ratings.csv.zip`, `books.csv.zip`, `book_tags.csv.zip`, `to_read.csv.zip`, dan `tags.csv` dari folder kerjanya (misalnya diunggah ke sesi Google Colab).
 
 ## Metrik Evaluasi
 
